@@ -1,25 +1,29 @@
 <div align="center">
 
-# AI Visual Prompt Gallery
+# CC Prompt Galaxy
 
-**A bilingual visual inspiration library for image, video, poster, product, character and PPT creators.**
+**A bilingual AI image and video prompt inspiration galaxy for visual creators.**
 
-[Explore the gallery](https://soulg.xyz/en/gallery.html) | [Chinese gallery](https://soulg.xyz/gallery.html) | [About soulg.xyz](https://soulg.xyz/en/about.html) | [Dev.to write-up](https://dev.to/tyjean/i-built-a-searchable-gallery-of-33000-ai-visual-prompts-490h) | [Product Hunt](https://www.producthunt.com/products/ai-visual-prompt-gallery?launch=ai-visual-prompt-gallery)
+[Explore CC Prompt Galaxy](https://ccprompt.com/en/gallery.html) | [西西灵感图库](https://ccprompt.com/gallery.html) | [Our story](https://ccprompt.com/en/about.html) | [Dev.to build note](https://dev.to/tyjean/i-built-a-searchable-gallery-of-33000-ai-visual-prompts-490h) | [Product Hunt](https://www.producthunt.com/products/ai-visual-prompt-gallery?launch=ai-visual-prompt-gallery)
 
-![Website](https://img.shields.io/badge/website-soulg.xyz-0d6b57)
-![Gallery](https://img.shields.io/badge/references-33000%2B-c46a3d)
+![Website](https://img.shields.io/badge/website-ccprompt.com-0d6b57)
+![Gallery](https://img.shields.io/badge/references-40000%2B-c46a3d)
 ![Media](https://img.shields.io/badge/media-images%20%7C%20videos%20%7C%20PPT-122f46)
 ![Search](https://img.shields.io/badge/search-semantic%20visual%20search-5f6b66)
 
-<h2>33,000+ Visual References, Still Growing</h2>
+<h2>40,000+ Visual References, Still Growing</h2>
 
 <p><strong>Images, videos and PPT prompt cases for creators who want to study real visual outcomes, not just isolated prompt text.</strong></p>
 
 </div>
 
-## What is this?
+## What is CC Prompt Galaxy?
 
-**AI Visual Prompt Gallery** is a curated prompt reference and visual inspiration site for creators who want to study how strong AI visuals are structured.
+**CC Prompt Galaxy** is the English name of **西西灵感图库**, a bilingual AI visual inspiration and prompt reference site at [ccprompt.com](https://ccprompt.com).
+
+The **CC** stands for **Click and Creative**. Creative work often begins with a click: an image makes you pause, a composition opens a new direction, or a detail becomes the starting point for something of your own. CC Prompt Galaxy connects that first moment of discovery with the next steps—understanding the prompt, studying the visual structure, and creating a new result.
+
+**Galaxy** describes how the library grows. More than 40,000 image, video and PPT references are organized into a searchable field of visual ideas instead of an isolated list of prompt text.
 
 Instead of only collecting text prompts, the gallery is organized around the final visual result: composition, style, subject, lighting, material, aspect ratio, source, model information and prompt structure.
 
@@ -38,8 +42,8 @@ These are small preview examples from the public gallery. Each card links back t
 <table>
   <tr>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/youmind_gpt_image_2_21981">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/youmind_gpt_image_2_21981.jpg" width="180" alt="Vintage travel poster prompt example">
+      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_21981">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_21981.jpg" width="180" alt="Vintage travel poster prompt example">
       </a>
       <br>
       <strong>Vintage Travel Poster</strong>
@@ -47,8 +51,8 @@ These are small preview examples from the public gallery. Each card links back t
       <sub>Art direction, palette, typography, place mood</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/youmind_gpt_image_2_23589">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/youmind_gpt_image_2_23589.jpg" width="180" alt="Product collectible prompt example">
+      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_23589">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_23589.jpg" width="180" alt="Product collectible prompt example">
       </a>
       <br>
       <strong>Product Object Study</strong>
@@ -56,8 +60,8 @@ These are small preview examples from the public gallery. Each card links back t
       <sub>Material, form, packaging, collectible detail</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/youmind_gpt_image_2_24487">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/youmind_gpt_image_2_24487.jpg" width="180" alt="Interior design prompt example">
+      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_24487">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_24487.jpg" width="180" alt="Interior design prompt example">
       </a>
       <br>
       <strong>Interior Visualization</strong>
@@ -65,8 +69,8 @@ These are small preview examples from the public gallery. Each card links back t
       <sub>Room layout, furniture, lens, annotation logic</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/doubao_video_44050341734718722">
-        <img src="https://media.soulg.xyz/data/thumbnails/videos/doubao_video_44050341734718722.jpg" width="180" alt="Video prompt example">
+      <a href="https://ccprompt.com/en/item/doubao_video_44050341734718722">
+        <img src="https://media.ccprompt.com/data/thumbnails/videos/doubao_video_44050341734718722.jpg" width="180" alt="Video prompt example">
       </a>
       <br>
       <strong>Video Scene Prompt</strong>
@@ -78,15 +82,15 @@ These are small preview examples from the public gallery. Each card links back t
 
 ## Fresh Picks
 
-Updated: 2026-07-03
+Updated: 2026-08-02
 
-This section can be refreshed from time to time so the repository feels alive without turning it into a full dataset mirror. Each example links to the full detail page on soulg.xyz.
+This section can be refreshed from time to time so the repository feels alive without turning it into a full dataset mirror. Each example links to the full detail page on ccprompt.com.
 
 <table>
   <tr>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/jimeng_7654194268906474798">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/jimeng_7654194268906474798.jpg" width="180" alt="Rainy orchid nature prompt example">
+      <a href="https://ccprompt.com/en/item/jimeng_7654194268906474798">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/jimeng_7654194268906474798.jpg" width="180" alt="Rainy orchid nature prompt example">
       </a>
       <br>
       <strong>Rainy Orchid Scene</strong>
@@ -94,8 +98,8 @@ This section can be refreshed from time to time so the repository feels alive wi
       <sub>Prompt focus: soft backlight, wet petals, mossy stream, natural atmosphere.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/youmind_gpt_image_2_17055">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/youmind_gpt_image_2_17055.jpg" width="180" alt="Double exposure traveler prompt example">
+      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_17055">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_17055.jpg" width="180" alt="Double exposure traveler prompt example">
       </a>
       <br>
       <strong>Double Exposure Traveler</strong>
@@ -103,8 +107,8 @@ This section can be refreshed from time to time so the repository feels alive wi
       <sub>Prompt focus: portrait silhouette, inner landscape, cinematic travel mood.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/youmind_gpt_image_2_23975">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/youmind_gpt_image_2_23975.jpg" width="180" alt="Galaxy geese dawn prompt example">
+      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_23975">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_23975.jpg" width="180" alt="Galaxy geese dawn prompt example">
       </a>
       <br>
       <strong>Cold Dawn Fantasy</strong>
@@ -112,8 +116,8 @@ This section can be refreshed from time to time so the repository feels alive wi
       <sub>Prompt focus: lakeshore, star river, migrating birds, blue atmosphere.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/jimeng_7639159207773605170">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/jimeng_7639159207773605170.jpg" width="180" alt="Urban fog spirit prompt example">
+      <a href="https://ccprompt.com/en/item/jimeng_7639159207773605170">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/jimeng_7639159207773605170.jpg" width="180" alt="Urban fog spirit prompt example">
       </a>
       <br>
       <strong>Urban Fog Spirit</strong>
@@ -123,8 +127,8 @@ This section can be refreshed from time to time so the repository feels alive wi
   </tr>
   <tr>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/jimeng_7631453766079810867">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/jimeng_7631453766079810867.jpg" width="180" alt="Snowstorm cinematic portrait prompt example">
+      <a href="https://ccprompt.com/en/item/jimeng_7631453766079810867">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/jimeng_7631453766079810867.jpg" width="180" alt="Snowstorm cinematic portrait prompt example">
       </a>
       <br>
       <strong>Snowstorm Portrait</strong>
@@ -132,8 +136,8 @@ This section can be refreshed from time to time so the repository feels alive wi
       <sub>Prompt focus: cold side light, film grain, weathered close-up.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/nanobanana_org_1048">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/nanobanana_org_1048.jpg" width="180" alt="Battle worn knight prompt example">
+      <a href="https://ccprompt.com/en/item/nanobanana_org_1048">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/nanobanana_org_1048.jpg" width="180" alt="Battle worn knight prompt example">
       </a>
       <br>
       <strong>Battle-Worn Knight</strong>
@@ -141,8 +145,8 @@ This section can be refreshed from time to time so the repository feels alive wi
       <sub>Prompt focus: armor detail, red robes, golden grass, cinematic scale.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/nano_banana_529">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/nano_banana_529.jpg" width="180" alt="Vintage dessert blueprint prompt example">
+      <a href="https://ccprompt.com/en/item/nano_banana_529">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/nano_banana_529.jpg" width="180" alt="Vintage dessert blueprint prompt example">
       </a>
       <br>
       <strong>Dessert Blueprint</strong>
@@ -150,8 +154,8 @@ This section can be refreshed from time to time so the repository feels alive wi
       <sub>Prompt focus: 1920s lab diagram, food object, pseudo-scientific labels.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://soulg.xyz/en/item/youmind_gpt_image_2_21832">
-        <img src="https://media.soulg.xyz/data/thumbnails/images/youmind_gpt_image_2_21832.jpg" width="180" alt="Y2K Japanese street collage poster prompt example">
+      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_21832">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_21832.jpg" width="180" alt="Y2K Japanese street collage poster prompt example">
       </a>
       <br>
       <strong>Y2K Street Editorial</strong>
@@ -212,7 +216,7 @@ These patterns are not formulas. They are starting points for learning how visua
 
 ## 中文说明
 
-**soulg.xyz AI 灵感图库** 是一个面向 AI 视觉创作者的灵感参考站，整理图片、视频、海报、角色、产品视觉和 PPT 方向的公开创作案例。
+**西西灵感图库（CC Prompt Galaxy）** 是一个面向 AI 视觉创作者的灵感参考站，整理图片、视频、海报、角色、产品视觉和 PPT 方向的公开创作案例。
 
 它更像一个“看图学提示词”的资料库：
 
@@ -225,12 +229,12 @@ These patterns are not formulas. They are starting points for learning how visua
 
 ## Links
 
-- Website: [https://soulg.xyz](https://soulg.xyz)
-- English gallery: [https://soulg.xyz/en/gallery.html](https://soulg.xyz/en/gallery.html)
-- Chinese gallery: [https://soulg.xyz/gallery.html](https://soulg.xyz/gallery.html)
-- About: [https://soulg.xyz/en/about.html](https://soulg.xyz/en/about.html)
-- Dev.to write-up: [I built a searchable gallery of 33,000+ AI visual prompts](https://dev.to/tyjean/i-built-a-searchable-gallery-of-27000-ai-visual-prompts-490h)
-- Product Hunt: [AI Visual Prompt Gallery](https://www.producthunt.com/products/ai-visual-prompt-gallery?launch=ai-visual-prompt-gallery)
+- Website: [https://ccprompt.com](https://ccprompt.com)
+- English gallery: [https://ccprompt.com/en/gallery.html](https://ccprompt.com/en/gallery.html)
+- Chinese gallery: [https://ccprompt.com/gallery.html](https://ccprompt.com/gallery.html)
+- About: [https://ccprompt.com/en/about.html](https://ccprompt.com/en/about.html)
+- Dev.to build note (original launch): [I built a searchable AI visual prompt gallery](https://dev.to/tyjean/i-built-a-searchable-gallery-of-27000-ai-visual-prompts-490h)
+- Product Hunt listing (original name): [AI Visual Prompt Gallery](https://www.producthunt.com/products/ai-visual-prompt-gallery?launch=ai-visual-prompt-gallery)
 - Contact: [tumi428@gmail.com](mailto:tumi428@gmail.com)
 
 ## Content, Rights and Takedown
