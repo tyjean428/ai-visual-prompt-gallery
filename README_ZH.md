@@ -1,12 +1,12 @@
-# 西西灵感图库 | CC Prompt Galaxy
+# 西西提示词 | CC Prompt Galaxy
 
 [访问主站](https://ccprompt.com/gallery.html) · [English Gallery](https://ccprompt.com/en/gallery.html) · [关于本站](https://ccprompt.com/about.html)
 
 这是 [ccprompt.com](https://ccprompt.com) 的公开项目说明页。
 
-**西西灵感图库**是中文官方名，英文名是 **CC Prompt Galaxy**。英文名中的 **CC** 代表 **Click and Creative**。
+**西西提示词**是中文官方名，英文名是 **CC Prompt Galaxy**。英文名中的 **CC** 代表 **Click and Creative**。
 
-创作往往从一次点击开始：一张图片让人停下来，一种构图打开新的方向，一个细节成为下一次创作的起点。西西灵感图库希望连接“发现灵感、理解提示词、创造自己的内容”这三个步骤。
+创作往往从一次点击开始：一张图片让人停下来，一种构图打开新的方向，一个细节成为下一次创作的起点。西西提示词希望连接“发现灵感、理解提示词、创造自己的内容”这三个步骤。
 
 **Galaxy** 代表灵感星河。这里不是简单堆放提示词，而是把四万多条图片、视频和 PPT 视觉参考，以及提示词、模型、来源、比例和采集信息整理到一起，形成可以浏览、搜索和学习的 AI 视觉灵感图库。
 
@@ -59,4 +59,4 @@ tumi428@gmail.com
 ## 许可
 
 本仓库不对媒体、提示词或数据集授予开源许可。  
-它只是西西灵感图库（`ccprompt.com`）的公开项目介绍和文档页面。
+它只是西西提示词（`ccprompt.com`）的公开项目介绍和文档页面。

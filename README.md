@@ -4,7 +4,7 @@
 
 **A bilingual AI image and video prompt inspiration galaxy for visual creators.**
 
-[Explore CC Prompt Galaxy](https://ccprompt.com/en/gallery.html) | [西西灵感图库](https://ccprompt.com/gallery.html) | [Our story](https://ccprompt.com/en/about.html) | [Dev.to build note](https://dev.to/tyjean/i-built-a-searchable-gallery-of-33000-ai-visual-prompts-490h) | [Product Hunt](https://www.producthunt.com/products/ai-visual-prompt-gallery?launch=ai-visual-prompt-gallery)
+[Explore CC Prompt Galaxy](https://ccprompt.com/en/gallery.html) | [西西提示词](https://ccprompt.com/gallery.html) | [Our story](https://ccprompt.com/en/about.html) | [Dev.to build note](https://dev.to/tyjean/i-built-a-searchable-gallery-of-33000-ai-visual-prompts-490h) | [Product Hunt](https://www.producthunt.com/products/ai-visual-prompt-gallery?launch=ai-visual-prompt-gallery)
 
 ![Website](https://img.shields.io/badge/website-ccprompt.com-0d6b57)
 ![Gallery](https://img.shields.io/badge/references-40000%2B-c46a3d)
@@ -19,7 +19,7 @@
 
 ## What is CC Prompt Galaxy?
 
-**CC Prompt Galaxy** is the English name of **西西灵感图库**, a bilingual AI visual inspiration and prompt reference site at [ccprompt.com](https://ccprompt.com).
+**CC Prompt Galaxy** is the English name of **西西提示词**, a bilingual AI image and video prompt library at [ccprompt.com](https://ccprompt.com).
 
 The **CC** stands for **Click and Creative**. Creative work often begins with a click: an image makes you pause, a composition opens a new direction, or a detail becomes the starting point for something of your own. CC Prompt Galaxy connects that first moment of discovery with the next steps—understanding the prompt, studying the visual structure, and creating a new result.
 
@@ -216,7 +216,7 @@ These patterns are not formulas. They are starting points for learning how visua
 
 ## 中文说明
 
-**西西灵感图库（CC Prompt Galaxy）** 是一个面向 AI 视觉创作者的灵感参考站，整理图片、视频、海报、角色、产品视觉和 PPT 方向的公开创作案例。
+**西西提示词（CC Prompt Galaxy）** 是一个面向 AI 视觉创作者的图片与视频提示词库，整理图片、视频、海报、角色、产品视觉和 PPT 方向的公开创作案例。
 
 它更像一个“看图学提示词”的资料库：
 
