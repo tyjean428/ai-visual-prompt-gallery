@@ -1,62 +1,112 @@
 # 西西提示词 | CC Prompt Galaxy
 
-[访问主站](https://ccprompt.com/gallery.html) · [English Gallery](https://ccprompt.com/en/gallery.html) · [关于本站](https://ccprompt.com/about.html)
+[访问中文图库](https://ccprompt.com/gallery.html) · [English Gallery](https://ccprompt.com/en/gallery.html) · [English README](README.md) · [关于本站](https://ccprompt.com/about.html)
 
-这是 [ccprompt.com](https://ccprompt.com) 的公开项目说明页。
+这是 [ccprompt.com](https://ccprompt.com) 的公开项目说明与 API 使用示例仓库。
 
-**西西提示词**是中文官方名，英文名是 **CC Prompt Galaxy**。英文名中的 **CC** 代表 **Click and Creative**。
+**西西提示词**是中文官方名，英文名是 **CC Prompt Galaxy**，其中 **CC** 代表 **Click and Creative**：从一次点击发现画面灵感，再理解提示词结构，创造自己的内容。**Galaxy** 代表持续增长、彼此关联的灵感星河。
 
-创作往往从一次点击开始：一张图片让人停下来，一种构图打开新的方向，一个细节成为下一次创作的起点。西西提示词希望连接“发现灵感、理解提示词、创造自己的内容”这三个步骤。
+## 40,000+ 视觉参考，持续整理
 
-**Galaxy** 代表灵感星河。这里不是简单堆放提示词，而是把四万多条图片、视频和 PPT 视觉参考，以及提示词、模型、来源、比例和采集信息整理到一起，形成可以浏览、搜索和学习的 AI 视觉灵感图库。
+图库整理图片与视频创作案例，将可视化结果、经过编辑的中英文提示词、创作解析及可获得的来源和模型信息放在一起。它适合用于灵感发现、学习研究和提示词写作练习。
 
-## 40,000+ 视觉灵感资源，持续更新中
+- 浏览海报、产品、空间、角色和视频等方向的参考。
+- 用自然语言语义搜索找到接近创作意图的内容。
+- 研究主体、场景、构图、光影、材质、镜头与限制条件。
+- 在电脑或手机浏览器中使用，无需另外安装原生 App。
+- 通过 API 将提示词搜索接入应用或智能体。
 
-图库目前整理了四万多个图片、视频和 PPT 视觉参考，并会继续补充新的公开灵感案例。重点不是“收藏得多”，而是让创作者能快速看到画面结果，再回到详情页研究提示词结构。
-
-## 它适合做什么
-
-- 找图片、视频和海报方向的创作灵感
-- 学习提示词如何描述主体、场景、构图、光影、材质和限制条件
-- 用语义搜索找到接近创作意图的画面
-- 对比不同模型和不同来源的视觉表达方式
-- 做 prompt 写作练习和创作参考整理
+这里提供参考与搜索；实际图片、视频生成需要在相应的生成工具中完成。公开图库可以免费浏览，API 的访问条件与限制以当前文档为准。
 
 ## 示例方向
 
-| 海报构图 | 产品视觉 | 空间设计 | 视频提示 |
-|---|---|---|---|
-| [![poster](https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_21981.jpg)](https://ccprompt.com/item/youmind_gpt_image_2_21981) | [![product](https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_23589.jpg)](https://ccprompt.com/item/youmind_gpt_image_2_23589) | [![interior](https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_24487.jpg)](https://ccprompt.com/item/youmind_gpt_image_2_24487) | [![video](https://media.ccprompt.com/data/thumbnails/videos/doubao_video_44050341734718722.jpg)](https://ccprompt.com/item/doubao_video_44050341734718722) |
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <a href="https://ccprompt.com/item/youmind_gpt_image_2_21981"><img src="https://media.ccprompt.com/data/thumbnails/images/art-deco-poster-delhi-india-ca3cb4d83d08.jpg" width="180" alt="旅行海报"></a>
+      <br><strong>旅行海报</strong>
+      <br><sub>配色、排版、字体与城市氛围</sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://ccprompt.com/item/youmind_gpt_image_2_23589"><img src="https://media.ccprompt.com/data/thumbnails/images/handcrafted-enamel-souvenir-magnet-ce48e32ceb9d.jpg" width="180" alt="珐琅纪念品"></a>
+      <br><strong>珐琅纪念品</strong>
+      <br><sub>材质、形体与参考主体的保留</sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://ccprompt.com/item/youmind_gpt_image_2_24487"><img src="https://media.ccprompt.com/data/thumbnails/images/ikea-children-s-bedroom-annotation-render-f4caf2c25dfa.jpg" width="180" alt="室内设计标注"></a>
+      <br><strong>室内设计标注</strong>
+      <br><sub>空间布局、家具、镜头与标注</sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://ccprompt.com/item/doubao_video_44050341734718722"><img src="https://media.ccprompt.com/data/thumbnails/videos/immersive-makeup-tutorial-foundation-to-diva-011b7454b748.jpg" width="180" alt="美妆视频流程"></a>
+      <br><strong>美妆视频流程</strong>
+      <br><sub>动作次序、道具与人物变化</sub>
+    </td>
+  </tr>
+</table>
 
-## 本期精选
+## 2026 年 10 月提示词学习精选
 
-更新日期：2026-08-02
+精选整理日期：**2026-10-21**。本次选择环境、生物、插画和角色造型等不同方向，方便比较提示词结构；这是一组学习案例，并非按作品发布时间排列的新作列表。
 
-这一部分可以隔一段时间更新一次，用来展示图库仍在持续整理。这里不搬运完整数据，只放少量可点击示例和提示词重点。
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <a href="https://ccprompt.com/item/jimeng_20260604133211_169f57"><img src="https://media.ccprompt.com/data/thumbnails/images/cozy-artistic-corner-shop-with-flowers-trees-lake-024ad1975972.jpg" width="180" alt="温馨街角小店"></a>
+      <br><strong>温馨街角小店</strong>
+      <br><sub>建筑、植物、生活细节与宁静环境</sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://ccprompt.com/item/jimeng_20260604133302_42355a"><img src="https://media.ccprompt.com/data/thumbnails/images/futuristic-illustration-starry-vortex-and-giant-whale-5203498fdb59.jpg" width="180" alt="星空巨鲸插画"></a>
+      <br><strong>星空巨鲸插画</strong>
+      <br><sub>深蓝配色、视觉纹样与动态视角</sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://ccprompt.com/item/jimeng_20260604133322_391fa2"><img src="https://media.ccprompt.com/data/thumbnails/images/jilong-nether-war-beast-charge-4630dd7685b1.jpg" width="180" alt="民俗奇幻异兽"></a>
+      <br><strong>民俗奇幻异兽</strong>
+      <br><sub>生物造型、氛围与运动感</sub>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://ccprompt.com/item/jimeng_20260604133345_f8edea"><img src="https://media.ccprompt.com/data/thumbnails/images/q-version-ming-scholar-looking-up-536c413423b7.jpg" width="180" alt="Q版明代书生"></a>
+      <br><strong>Q版明代书生</strong>
+      <br><sub>轮廓、比例、服装与干净背景</sub>
+    </td>
+  </tr>
+</table>
 
-| 自然氛围 | 双重曝光 | 奇幻场景 | 技术图解 |
-|---|---|---|---|
-| [![orchid](https://media.ccprompt.com/data/thumbnails/images/jimeng_7654194268906474798.jpg)](https://ccprompt.com/item/jimeng_7654194268906474798)<br>提示词重点：雨中兰花、水珠、苔藓溪流、柔和侧逆光 | [![traveler](https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_17055.jpg)](https://ccprompt.com/item/youmind_gpt_image_2_17055)<br>提示词重点：侧脸剪影、内嵌风景、电影感旅行氛围 | [![knight](https://media.ccprompt.com/data/thumbnails/images/nanobanana_org_1048.jpg)](https://ccprompt.com/item/nanobanana_org_1048)<br>提示词重点：盔甲细节、红色破损长袍、金色草地 | [![blueprint](https://media.ccprompt.com/data/thumbnails/images/nano_banana_529.jpg)](https://ccprompt.com/item/nano_banana_529)<br>提示词重点：复古实验室蓝图、甜点主体、科学标注 |
+## 从浏览到创作
 
-| 都市怪谈 | 暴雪人像 | 星河黎明 | 街头海报 |
-|---|---|---|---|
-| [![fog spirit](https://media.ccprompt.com/data/thumbnails/images/jimeng_7639159207773605170.jpg)](https://ccprompt.com/item/jimeng_7639159207773605170)<br>提示词重点：高空俯瞰、白雾灵体、都市压迫感 | [![snow portrait](https://media.ccprompt.com/data/thumbnails/images/jimeng_7631453766079810867.jpg)](https://ccprompt.com/item/jimeng_7631453766079810867)<br>提示词重点：冷调侧光、雪花冰晶、35mm 胶片颗粒 | [![geese](https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_23975.jpg)](https://ccprompt.com/item/youmind_gpt_image_2_23975)<br>提示词重点：湖边黎明、星河、迁徙鸟群、冷蓝氛围 | [![street poster](https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_21832.jpg)](https://ccprompt.com/item/youmind_gpt_image_2_21832)<br>提示词重点：Y2K 日式街头、拼贴、纸张纹理、杂志排版 |
+1. 按方向浏览，或搜索“电影感雨夜街道，逆光人物剪影”等画面描述。
+2. 打开详情页，阅读提示词、创作解析及可获得的来源、模型信息。
+3. 对照画面研究构图、光影、材质与约束条件分别起了什么作用。
+4. 在自己的生成工具中应用这些方法；实际效果取决于模型、参数和参考输入。
+
+## 开发者入口
+
+API 使用 `POST https://ccprompt.com/api/v1/search`，支持自然语言查询、图片或视频筛选以及分页。结果可包含提示词、媒体链接、来源信息与详情页地址，具体字段以 OpenAPI 文档为准。
+
+- [API 快速接入指南](docs/API_QUICKSTART.md)
+- [不依赖第三方库的 Python 示例](examples/search_prompts.py)
+- [中文 API 文档](https://ccprompt.com/xixi-api.html) / [English API documentation](https://ccprompt.com/en/xixi-api.html)
+- [OpenAPI 规范](https://ccprompt.com/xixi-api-openapi.json)
+- [中文作品索引](https://ccprompt.com/prompts/) / [English prompt index](https://ccprompt.com/en/prompts/)
+
+API 使用 Bearer API Key 认证。示例通过环境变量读取密钥，不要把真实密钥提交到 GitHub 或写进公开网页。
+
+## 最近更新
+
+**2026-10-21**：更新中英文项目说明和学习精选，更新预览图片地址，补充 API 接入文档及 Python 示例。完整记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+网站的 [llms.txt](https://ccprompt.com/llms.txt) 汇总了公开页面和 API 文档入口，供会读取它的工具导航使用，不保证搜索排名或大模型收录、推荐。
 
 ## 版权和删除
 
-本仓库只是公开说明页，不发布网站数据库、完整素材包、采集脚本或全量提示词数据。
+本仓库提供公开项目说明和 API 使用示例，不发布网站后台、私有采集脚本、数据库、完整素材包或全量提示词数据。
 
-图库内容来源于公开可访问网页的整理，仅用于灵感参考、学习研究和创作启发。原始图片、视频、提示词、作者信息及相关材料的权利归原作者或相关权利方所有。
+原始图片、视频、提示词、作者信息及相关材料的权利归原作者或相关权利方所有。本站整理编辑的提示词、翻译、解析与内容编排用于灵感参考、学习研究和创作启发，请勿批量镜像或重新发布为数据集。
 
-如果你认为本站内容涉及版权、肖像权、品牌权利或其他权益问题，请联系：
-
-```text
-tumi428@gmail.com
-```
-
-我们会尽快核查并处理删除或调整请求。
+如果内容涉及版权、肖像权、品牌权利或其他权益问题，请联系 [tumi428@gmail.com](mailto:tumi428@gmail.com)。我们会尽快核查并处理删除或调整请求。
 
 ## 许可
 
-本仓库不对媒体、提示词或数据集授予开源许可。  
-它只是西西提示词（`ccprompt.com`）的公开项目介绍和文档页面。
+本仓库不对媒体、提示词或数据集授予开源许可。增加 API 使用示例不改变图库内容的权利归属，也不代表网站后台开源。另请参阅[条款和免责声明](https://ccprompt.com/terms.html)。

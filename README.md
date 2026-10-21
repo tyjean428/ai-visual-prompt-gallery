@@ -4,16 +4,16 @@
 
 **A bilingual AI image and video prompt inspiration galaxy for visual creators.**
 
-[Explore CC Prompt Galaxy](https://ccprompt.com/en/gallery.html) | [西西提示词](https://ccprompt.com/gallery.html) | [Our story](https://ccprompt.com/en/about.html) | [Dev.to build note](https://dev.to/tyjean/i-built-a-searchable-gallery-of-33000-ai-visual-prompts-490h) | [Product Hunt](https://www.producthunt.com/products/ai-visual-prompt-gallery?launch=ai-visual-prompt-gallery)
+[Explore CC Prompt Galaxy](https://ccprompt.com/en/gallery.html) | [西西提示词](https://ccprompt.com/gallery.html) | [中文说明](README_ZH.md) | [Our story](https://ccprompt.com/en/about.html) | [Dev.to build note](https://dev.to/tyjean/i-built-a-searchable-gallery-of-33000-ai-visual-prompts-490h) | [Product Hunt](https://www.producthunt.com/products/ai-visual-prompt-gallery?launch=ai-visual-prompt-gallery)
 
 ![Website](https://img.shields.io/badge/website-ccprompt.com-0d6b57)
 ![Gallery](https://img.shields.io/badge/references-40000%2B-c46a3d)
-![Media](https://img.shields.io/badge/media-images%20%7C%20videos%20%7C%20PPT-122f46)
+![Media](https://img.shields.io/badge/media-images%20%7C%20videos-122f46)
 ![Search](https://img.shields.io/badge/search-semantic%20visual%20search-5f6b66)
 
 <h2>40,000+ Visual References, Still Growing</h2>
 
-<p><strong>Images, videos and PPT prompt cases for creators who want to study real visual outcomes, not just isolated prompt text.</strong></p>
+<p><strong>Image and video prompt cases for creators who want to study real visual outcomes, not just isolated prompt text.</strong></p>
 
 </div>
 
@@ -23,7 +23,7 @@
 
 The **CC** stands for **Click and Creative**. Creative work often begins with a click: an image makes you pause, a composition opens a new direction, or a detail becomes the starting point for something of your own. CC Prompt Galaxy connects that first moment of discovery with the next steps—understanding the prompt, studying the visual structure, and creating a new result.
 
-**Galaxy** describes how the library grows. More than 40,000 image, video and PPT references are organized into a searchable field of visual ideas instead of an isolated list of prompt text.
+**Galaxy** describes how the library grows. More than 40,000 image and video references are organized into a searchable field of visual ideas instead of an isolated list of prompt text.
 
 Instead of only collecting text prompts, the gallery is organized around the final visual result: composition, style, subject, lighting, material, aspect ratio, source, model information and prompt structure.
 
@@ -43,7 +43,7 @@ These are small preview examples from the public gallery. Each card links back t
   <tr>
     <td width="25%" align="center">
       <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_21981">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_21981.jpg" width="180" alt="Vintage travel poster prompt example">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/art-deco-poster-delhi-india-ca3cb4d83d08.jpg" width="180" alt="Vintage travel poster prompt example">
       </a>
       <br>
       <strong>Vintage Travel Poster</strong>
@@ -52,7 +52,7 @@ These are small preview examples from the public gallery. Each card links back t
     </td>
     <td width="25%" align="center">
       <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_23589">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_23589.jpg" width="180" alt="Product collectible prompt example">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/handcrafted-enamel-souvenir-magnet-ce48e32ceb9d.jpg" width="180" alt="Product collectible prompt example">
       </a>
       <br>
       <strong>Product Object Study</strong>
@@ -61,7 +61,7 @@ These are small preview examples from the public gallery. Each card links back t
     </td>
     <td width="25%" align="center">
       <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_24487">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_24487.jpg" width="180" alt="Interior design prompt example">
+        <img src="https://media.ccprompt.com/data/thumbnails/images/ikea-children-s-bedroom-annotation-render-f4caf2c25dfa.jpg" width="180" alt="Interior design prompt example">
       </a>
       <br>
       <strong>Interior Visualization</strong>
@@ -70,97 +70,41 @@ These are small preview examples from the public gallery. Each card links back t
     </td>
     <td width="25%" align="center">
       <a href="https://ccprompt.com/en/item/doubao_video_44050341734718722">
-        <img src="https://media.ccprompt.com/data/thumbnails/videos/doubao_video_44050341734718722.jpg" width="180" alt="Video prompt example">
+        <img src="https://media.ccprompt.com/data/thumbnails/videos/immersive-makeup-tutorial-foundation-to-diva-011b7454b748.jpg" width="180" alt="Video prompt example">
       </a>
       <br>
-      <strong>Video Scene Prompt</strong>
+      <strong>Makeup Video Sequence</strong>
       <br>
       <sub>Action sequence, pacing, subject transition</sub>
     </td>
   </tr>
 </table>
 
-## Fresh Picks
+## October 2026 Prompt Study Selection
 
-Updated: 2026-08-02
-
-This section can be refreshed from time to time so the repository feels alive without turning it into a full dataset mirror. Each example links to the full detail page on ccprompt.com.
+Selection refreshed on **2026-10-21**. These four references cover environment design, illustration, fantasy creatures and character proportions. This is a curated study selection, rather than a feed ordered by publication date.
 
 <table>
   <tr>
     <td width="25%" align="center">
-      <a href="https://ccprompt.com/en/item/jimeng_7654194268906474798">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/jimeng_7654194268906474798.jpg" width="180" alt="Rainy orchid nature prompt example">
-      </a>
-      <br>
-      <strong>Rainy Orchid Scene</strong>
-      <br>
-      <sub>Prompt focus: soft backlight, wet petals, mossy stream, natural atmosphere.</sub>
+      <a href="https://ccprompt.com/en/item/jimeng_20260604133211_169f57"><img src="https://media.ccprompt.com/data/thumbnails/images/cozy-artistic-corner-shop-with-flowers-trees-lake-024ad1975972.jpg" width="180" alt="Cozy Corner Shop"></a>
+      <br><strong>Cozy Corner Shop</strong>
+      <br><sub>Architecture, planting, everyday detail and a calm setting.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_17055">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_17055.jpg" width="180" alt="Double exposure traveler prompt example">
-      </a>
-      <br>
-      <strong>Double Exposure Traveler</strong>
-      <br>
-      <sub>Prompt focus: portrait silhouette, inner landscape, cinematic travel mood.</sub>
+      <a href="https://ccprompt.com/en/item/jimeng_20260604133302_42355a"><img src="https://media.ccprompt.com/data/thumbnails/images/futuristic-illustration-starry-vortex-and-giant-whale-5203498fdb59.jpg" width="180" alt="Cosmic Whale Illustration"></a>
+      <br><strong>Cosmic Whale Illustration</strong>
+      <br><sub>Deep blue palette, optical patterns and a dynamic viewpoint.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_23975">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_23975.jpg" width="180" alt="Galaxy geese dawn prompt example">
-      </a>
-      <br>
-      <strong>Cold Dawn Fantasy</strong>
-      <br>
-      <sub>Prompt focus: lakeshore, star river, migrating birds, blue atmosphere.</sub>
+      <a href="https://ccprompt.com/en/item/jimeng_20260604133322_391fa2"><img src="https://media.ccprompt.com/data/thumbnails/images/jilong-nether-war-beast-charge-4630dd7685b1.jpg" width="180" alt="Folklore Fantasy Creature"></a>
+      <br><strong>Folklore Fantasy Creature</strong>
+      <br><sub>Creature design, atmosphere and a sense of motion.</sub>
     </td>
     <td width="25%" align="center">
-      <a href="https://ccprompt.com/en/item/jimeng_7639159207773605170">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/jimeng_7639159207773605170.jpg" width="180" alt="Urban fog spirit prompt example">
-      </a>
-      <br>
-      <strong>Urban Fog Spirit</strong>
-      <br>
-      <sub>Prompt focus: high-angle city scene, mist body, supernatural tension.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" align="center">
-      <a href="https://ccprompt.com/en/item/jimeng_7631453766079810867">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/jimeng_7631453766079810867.jpg" width="180" alt="Snowstorm cinematic portrait prompt example">
-      </a>
-      <br>
-      <strong>Snowstorm Portrait</strong>
-      <br>
-      <sub>Prompt focus: cold side light, film grain, weathered close-up.</sub>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://ccprompt.com/en/item/nanobanana_org_1048">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/nanobanana_org_1048.jpg" width="180" alt="Battle worn knight prompt example">
-      </a>
-      <br>
-      <strong>Battle-Worn Knight</strong>
-      <br>
-      <sub>Prompt focus: armor detail, red robes, golden grass, cinematic scale.</sub>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://ccprompt.com/en/item/nano_banana_529">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/nano_banana_529.jpg" width="180" alt="Vintage dessert blueprint prompt example">
-      </a>
-      <br>
-      <strong>Dessert Blueprint</strong>
-      <br>
-      <sub>Prompt focus: 1920s lab diagram, food object, pseudo-scientific labels.</sub>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://ccprompt.com/en/item/youmind_gpt_image_2_21832">
-        <img src="https://media.ccprompt.com/data/thumbnails/images/youmind_gpt_image_2_21832.jpg" width="180" alt="Y2K Japanese street collage poster prompt example">
-      </a>
-      <br>
-      <strong>Y2K Street Editorial</strong>
-      <br>
-      <sub>Prompt focus: Tokyo collage, torn paper, fashion magazine layout.</sub>
+      <a href="https://ccprompt.com/en/item/jimeng_20260604133345_f8edea"><img src="https://media.ccprompt.com/data/thumbnails/images/q-version-ming-scholar-looking-up-536c413423b7.jpg" width="180" alt="Chibi Scholar Character"></a>
+      <br><strong>Chibi Scholar Character</strong>
+      <br><sub>Silhouette, proportions, clothing and a clean background.</sub>
     </td>
   </tr>
 </table>
@@ -186,7 +130,6 @@ The goal is not to replace creative thinking. The goal is to make visual prompt 
 - Character and mascot concepts
 - Product visualization ideas
 - Interior and space design references
-- PPT and presentation-style visual cases
 - Bilingual Chinese/English browsing pages
 - Semantic visual search for image and video discovery
 
@@ -216,7 +159,7 @@ These patterns are not formulas. They are starting points for learning how visua
 
 ## 中文说明
 
-**西西提示词（CC Prompt Galaxy）** 是一个面向 AI 视觉创作者的图片与视频提示词库，整理图片、视频、海报、角色、产品视觉和 PPT 方向的公开创作案例。
+**西西提示词（CC Prompt Galaxy）** 是一个面向 AI 视觉创作者的图片与视频提示词库，整理图片、视频、海报、角色和产品视觉方向的公开创作案例。
 
 它更像一个“看图学提示词”的资料库：
 
@@ -226,6 +169,26 @@ These patterns are not formulas. They are starting points for learning how visua
 - 用中英文页面服务不同创作者。
 
 适合用于学习、研究、灵感整理和提示词写作练习。
+
+## Browser and API Access
+
+The public gallery is free to browse in desktop and mobile browsers. A mobile website is supported; a separate native app is not required.
+
+Applications and agents can use `POST https://ccprompt.com/api/v1/search` to search with natural language and receive structured results, including available prompt text, media links and detail-page URLs. API access requires a Bearer API key; consult the live documentation for access requirements and limits.
+
+- [API quickstart](docs/API_QUICKSTART.md)
+- [Dependency-free Python client example](examples/search_prompts.py)
+- [English API documentation](https://ccprompt.com/en/xixi-api.html) / [中文 API 文档](https://ccprompt.com/xixi-api.html)
+- [OpenAPI specification](https://ccprompt.com/xixi-api-openapi.json)
+- [English prompt index](https://ccprompt.com/en/prompts/) / [中文作品索引](https://ccprompt.com/prompts/)
+
+The gallery is a reference and search service. Image and video generation takes place in a separate generation tool. Do not put API keys in a public repository or browser bundle.
+
+## Project Updates
+
+**2026-10-21:** refreshed the English/Chinese documentation and study selection, updated preview URLs, and added an API quickstart and a Python example. See [CHANGELOG.md](CHANGELOG.md).
+
+The site's [llms.txt](https://ccprompt.com/llms.txt) provides a compact navigation guide to public pages and API documentation. It does not guarantee search ranking, model inclusion or recommendations.
 
 ## Links
 
@@ -239,7 +202,7 @@ These patterns are not formulas. They are starting points for learning how visua
 
 ## Content, Rights and Takedown
 
-This repository is a public documentation page for the gallery. It does not publish the website database, original media archive, private collection scripts or full dataset.
+This repository provides public project documentation and an API usage example for the gallery. It does not publish the website database, original media archive, private collection scripts or full dataset.
 
 The gallery organizes publicly accessible creative references for inspiration, learning and research. Original images, videos, prompts, author information and related materials remain owned by their original creators or rights holders.
 
