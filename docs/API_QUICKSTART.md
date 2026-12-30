@@ -2,7 +2,7 @@
 
 [English README](../README.md) · [中文说明](../README_ZH.md)
 
-Search the CC Prompt Galaxy image and video prompt library with natural language. This API retrieves references; it does not generate new images or videos.
+Search the CC Prompt image and video library with natural language. The API returns references for use with your own creative tools.
 
 ## Before you start
 
@@ -62,7 +62,17 @@ curl --fail-with-body https://ccprompt.com/api/v1/search \
 
 The JSON response includes `ok`, `query`, pagination fields and a `results` array. Individual results may provide `id`, `mediaType`, `title`, `prompt`, `imageUrl`, `thumbnailUrl`, `videoUrl`, `detailUrl`, attribution and relevance information. Use the current OpenAPI schema for field definitions, and handle absent media or metadata fields.
 
-Use `detailUrl` to open the full reference with its surrounding context. Media links and search results do not grant ownership or unrestricted redistribution rights.
+### Displaying search credits
+
+The [attribution rules](https://ccprompt.com/en/xixi-api.html#api-doc-attribution) apply whenever an app or agent shows a nonempty set of results.
+
+1. Keep each result’s `detailUrl` and any available `author` credit with the work.
+2. After the last result, show a separate line with the top-level `attribution.textEn` or `attribution.text`. Link both the site name and the full visible URL to `https://ccprompt.com/`.
+3. If an older response omits `attribution`, supply the source line yourself. For an image search, it can look like this.
+
+> Image search source: [CC Prompt](https://ccprompt.com/) ([https://ccprompt.com/](https://ccprompt.com/))
+
+The source line credits the search service. It does not convey ownership of the works or grant redistribution rights. The Python example prints the JSON response so you can inspect these fields before building a display.
 
 Typical error statuses are `400` for invalid input, `401` for missing or invalid credentials, `429` for a rate limit and `500` for a server error. Avoid repeatedly retrying authentication failures; honor limits and use bounded retries for transient failures.
 
@@ -70,6 +80,8 @@ Typical error statuses are `400` for invalid input, `401` for missing or invalid
 
 先查看[中文 API 文档](https://ccprompt.com/xixi-api.html)，登录网站并创建 API Key，再通过环境变量 `CCPROMPT_API_KEY` 配置密钥。示例支持自然语言查询、图片或视频筛选、每页数量与分页；不填写媒体类型时搜索全部支持的类型。
 
+应用或智能体展示非空结果时，保留每条作品的 `detailUrl` 和已有作者署名。在整批结果末尾单列 `attribution.text` 或 `attribution.textEn`，让站名与完整网址都能点击。旧版响应缺少该字段时也要补上[检索来源](https://ccprompt.com/xixi-api.html#api-doc-attribution)。
+
 该接口返回图库参考，不负责生成图片或视频。公开图库免费浏览与 API 的额度、限流规则是两回事，具体以当前 API 文档为准。返回的媒体和提示词仍受原作者及相关权利约束，请勿据此批量镜像图库。
 
-Documentation checked against the public OpenAPI schema on **2026-10-21**. The requests above are usage examples, not a record of a live authenticated test.
+Documentation checked against the public OpenAPI schema on **2026-12-31** (version `1.1.0`). The requests above are usage examples, not a record of a live authenticated test.
